@@ -1,1 +1,3 @@
-Welcome to the Quarkus_CloudNativeSpike wiki!
+# Initial Project Setup
+
+https://quarkus.io/get-started/
